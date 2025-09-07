@@ -1,0 +1,123 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 500px;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Dark Mode */
+.dark {
+  background: #1e1e1e;
+  color: #fff;
+}
+.dark .container {
+  background: #2c2c2c;
+  color: #fff;
+}
+
+/* Theme Button */
+.theme-btn {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.theme-btn:hover {
+  background: #444;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #45a049;
+}
+
+/* Search */
+#search {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: grab;
+  transition: background 0.3s;
+}
+
+li:active {
+  cursor: grabbing;
+  background: #ececec;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li.overdue {
+  background: #ffcccc;
+}
+
+.actions button {
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 10px;
+}
+
+.done { background: #4CAF50; color: white; }
+.edit { background: #2196F3; color: white; }
+.delete { background: #f44336; color: white; }
